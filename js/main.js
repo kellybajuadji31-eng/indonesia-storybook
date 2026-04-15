@@ -125,3 +125,7 @@ function playAudio() {
 function openDictionary() {
     alert("Dictionary opened! This will show definitions for difficult words.");
 }
+
+function toggleBackgroundMusic() {
+    alert("Music feature coming soon! This will play traditional Indonesian instruments.");
+}

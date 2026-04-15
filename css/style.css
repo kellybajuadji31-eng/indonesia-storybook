@@ -171,6 +171,25 @@ body {
   transform: scale(1.1);
 }
 
+/* Position the Music Icon (Above the Mic) */
+#music-icon-btn {
+  position: absolute;
+  bottom: 170px; /* 100px + 50px icon height + 20px gap */
+  right: 26px;  
+  width: 50px;
+  height: 50px;
+  background: url("../images/music.png") center/contain no-repeat;
+  border: none;
+  cursor: pointer;
+  z-index: 100;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+  transition: transform 0.2s ease;
+}
+
+/* Update your hover effect to include the new button */
+#dict-icon-btn:hover, #mic-icon-btn:hover, #music-icon-btn:hover {
+  transform: scale(1.1);
+}
 
 .flipbook-header {
   display: flex;
