@@ -127,5 +127,5 @@ function openDictionary() {
 }
 
 function toggleBackgroundMusic() {
-    alert("Music feature coming soon! This will play traditional Indonesian instruments.");
+    alert("Music feature coming soon! This will play background music to reflect the characters' emotional arcs.");
 }
